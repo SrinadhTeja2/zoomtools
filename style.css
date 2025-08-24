@@ -1,0 +1,15 @@
+.parent{
+    /* border:2px solid pink; */
+    background-color: black;
+    color:aliceblue;
+    height:70px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    margin-top: 300px;
+    padding:10px;
+   
+}
+i{
+    font-size:xx-large;
+}
